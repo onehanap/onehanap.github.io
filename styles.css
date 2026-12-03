@@ -1,9 +1,9 @@
 :root {
   color-scheme: light;
-  --paper: #f7f8fc;
+  --paper: #fafaf9;
   --ink: #161b2a;
   --muted: #51586b;
-  --accent: #293c9d;
+  --accent: #414e67;
   --line: #d4d8e5;
   --serif: "Iowan Old Style", "Palatino Linotype", Georgia, serif;
   --sans: "Segoe UI", system-ui, sans-serif;
@@ -50,29 +50,11 @@ a:focus-visible {
   padding-bottom: 4rem;
 }
 
-.site-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.75rem 2rem;
-  padding-block: 1.15rem;
-  border-bottom: 1px solid var(--line);
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding-top: 1rem;
   font-size: 0.9rem;
 }
-
-.site-header nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem clamp(0.9rem, 2.5vw, 2.1rem);
-}
-
-.site-header a {
-  display: inline-block;
-  padding-block: 0.3rem;
-  text-decoration: none;
-}
-
-.site-header a:hover { text-decoration: underline; }
 
 .github {
   color: var(--accent);
@@ -81,10 +63,10 @@ a:focus-visible {
 
 .profile {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(11rem, 27%);
+  grid-template-columns: minmax(0, 1fr) minmax(8rem, 12rem);
   align-items: center;
   gap: clamp(2rem, 6vw, 5.25rem);
-  padding-block: clamp(3.75rem, 8vw, 7rem);
+  padding-block: clamp(2.5rem, 5vw, 4rem);
 }
 
 h1, h2 {
@@ -94,11 +76,10 @@ h1, h2 {
 }
 
 h1 {
-  margin-bottom: 1.4rem;
-  color: var(--accent);
-  font-size: clamp(3rem, 7.1vw, 6.2rem);
-  letter-spacing: -0.058em;
-  line-height: 0.99;
+  margin-bottom: 1rem;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  letter-spacing: -0.035em;
+  line-height: 1.1;
 }
 
 .profile p {
@@ -114,7 +95,6 @@ h1 {
   width: 100%;
   height: auto;
   justify-self: end;
-  border-bottom: 3px solid var(--accent);
 }
 
 .section {
@@ -126,8 +106,7 @@ h1 {
 }
 
 h2 {
-  color: var(--accent);
-  font-size: clamp(1.48rem, 2.5vw, 2.05rem);
+  font-size: clamp(1.3rem, 2vw, 1.55rem);
   letter-spacing: -0.035em;
   line-height: 1.12;
   text-wrap: balance;
@@ -227,22 +206,16 @@ h3 {
     padding-bottom: 2rem;
   }
 
-  .site-header {
-    align-items: flex-start;
-    gap: 0.5rem 0.85rem;
-    padding-block: 0.7rem;
-  }
-
   .profile {
     grid-template-columns: 1fr;
     gap: 1.6rem;
-    padding-block: 2.75rem;
+    padding-block: 2.25rem;
   }
 
   h1 { margin-bottom: 1.05rem; }
 
   .portrait {
-    width: min(48%, 11.5rem);
+    width: min(40%, 9rem);
     justify-self: start;
   }
 
